@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BORA GROUP | Building Legacy Across Industries Since 1947</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Established in 1947, BORA GROUP is a premium global business conglomerate with a diversified presence in Real Estate, Overseas Trade, Garments & Textiles, Industrial Supplies, and Hospitality & Services.">
+  <meta name="keywords" content="Bora Group, Bora Brothers, Real Estate Kopargaon, Overseas Trade India, Global Trade, Industrial Supplies, Garments, Hospitality, Luxury Developers, Sunil Bora, Jay Bora">
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#C5A880',
+              hover: '#D4AF37',
+            },
+            navy: '#053C8F',
+            dark: '#05050A',
+            light: '#F6F9FD'
+          },
+          fontFamily: {
+            sans: ['Flexo Soft', 'Poppins', 'sans-serif'],
+            heading: ['Buckin', 'Montserrat', 'sans-serif'],
+            serif: ['Buckin', 'Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <!-- FontAwesome & Lucide Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Spline 3D Viewer -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.0/build/spline-viewer.js"></script>
+  <!-- Custom Premium Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white text-gray-800 selection:bg-gold selection:text-dark">
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-indicator" class="fixed top-0 left-0 h-1 bg-gold z-[100] transition-all duration-75" style="width: 0%;"></div>
+
+  <!-- STICKY NAVBAR -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center group">
+        <img id="navbar-logo" src="images/logo_new.png" alt="BORA GROUP" class="transition-all duration-300 group-hover:scale-105">
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center space-x-8 font-heading text-xs font-semibold uppercase tracking-widest">
+        <a href="index.html" class="text-gold relative after:absolute after:bottom-[-8px] after:left-0 after:w-full after:h-[2px] after:bg-gold transition-colors" data-i18n="nav_home">Home</a>
+        
+        <!-- About Dropdown -->
+        <div class="relative group py-2">
+          <a href="about.html" class="text-white/80 hover:text-white transition-colors duration-300 flex items-center space-x-1.5">
+            <span data-i18n="nav_about">About</span>
+            <i class="fa-solid fa-chevron-down text-[8px] transition-transform duration-300 group-hover:rotate-180"></i>
+          </a>
+          <div class="nav-dropdown-menu absolute top-full left-1/2 -translate-x-1/2 mt-2 w-52 rounded-xl p-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-50">
+            <a href="history.html" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_history">Our History</a>
+            <a href="about.html#vision-mission" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_vision">Vision & Mission</a>
+            <a href="about.html#overview" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_overview">Company Overview</a>
+            <a href="about.html#reviews" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_testimonials">Testimonials</a>
+          </div>
+        </div>
+
+        <!-- Business Dropdown -->
+        <div class="relative group py-2">
+          <a href="business.html" class="text-white/80 hover:text-white transition-colors duration-300 flex items-center space-x-1.5">
+            <span data-i18n="nav_business">Business</span>
+            <i class="fa-solid fa-chevron-down text-[8px] transition-transform duration-300 group-hover:rotate-180"></i>
+          </a>
+          <div class="nav-dropdown-menu absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 rounded-xl p-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-50">
+            <a href="overseas-trade.html" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_overseas">Overseas Trade</a>
+            <a href="real-estate.html" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_realestate">Real Estate</a>
+
+            <a href="garments.html" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_garments">Garments & Textiles</a>
+            <a href="industrial-supply.html" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_industrial">Industrial Supply</a>
+            <a href="hospitality.html" class="nav-dropdown-link block px-4 py-2.5 rounded-lg text-[9px] tracking-wider uppercase transition-all duration-200" data-i18n="nav_hospitality">Hospitality & Services</a>
+          </div>
+        </div>
+
+
+        <a href="contact.html" class="text-white/80 hover:text-white transition-colors duration-300" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+
+
+      <!-- Desktop Contact CTA -->
+      <div class="hidden lg:flex">
+        <a href="contact.html" class="btn-premium-gold text-[10px] px-6 py-2.5" data-i18n="nav_get_in_touch">Get In Touch</a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-white hover:text-gold transition-colors focus:outline-none" aria-label="Toggle Mobile Menu">
+        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE FULLSCREEN OVERLAY MENU -->
+  <div id="mobile-menu" class="fixed inset-y-0 right-0 w-full sm:w-80 bg-dark/95 backdrop-blur-xl border-l border-white/10 z-40 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col justify-between p-8 pt-28">
+    <div class="flex flex-col space-y-6 font-heading text-lg font-semibold uppercase tracking-widest">
+      <a href="index.html" class="text-gold border-b border-white/5 pb-3" data-i18n="nav_home">Home</a>
+      
+      <!-- Mobile About Accordion -->
+      <div class="border-b border-white/5 pb-3">
+        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-white/70 hover:text-white transition-colors focus:outline-none">
+          <span data-i18n="nav_about">About</span>
+          <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+        </button>
+        <div class="mobile-dropdown-content max-h-0 overflow-hidden pl-4 space-y-3 mt-0">
+          <a href="history.html" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider mt-3" data-i18n="nav_history">Our History</a>
+          <a href="about.html#vision-mission" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_vision">Vision & Mission</a>
+          <a href="about.html#overview" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_overview">Company Overview</a>
+          <a href="about.html#reviews" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_testimonials">Testimonials</a>
+        </div>
+      </div>
+
+      <!-- Mobile Business Accordion -->
+      <div class="border-b border-white/5 pb-3">
+        <button class="mobile-dropdown-btn w-full flex justify-between items-center text-white/70 hover:text-white transition-colors focus:outline-none">
+          <span data-i18n="nav_business">Business</span>
+          <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+        </button>
+        <div class="mobile-dropdown-content max-h-0 overflow-hidden pl-4 space-y-3 mt-0">
+          <a href="overseas-trade.html" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider mt-3" data-i18n="nav_overseas">Overseas Trade</a>
+          <a href="real-estate.html" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_realestate">Real Estate</a>
+          <a href="garments.html" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_garments">Garments</a>
+          <a href="industrial-supply.html" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_industrial">Industrial Supply</a>
+          <a href="hospitality.html" class="block text-xs text-white/50 hover:text-white uppercase tracking-wider" data-i18n="nav_hospitality">Hospitality / Hotel</a>
+        </div>
+      </div>
+
+
+
+      <a href="contact.html" class="text-white/70 hover:text-white border-b border-white/5 pb-3 transition-colors" data-i18n="nav_contact">Contact</a>
+    </div>
+    
+    <div class="flex flex-col space-y-6">
+      <a href="contact.html" class="btn-premium-gold text-center text-xs" data-i18n="nav_request_consulting">Request Consulting</a>
+      <div class="text-center text-[10px] uppercase tracking-widest text-white/40">
+        © 2026 BORA GROUP
+      </div>
+    </div>
+  </div>
+  <!-- HERO CAROUSEL SECTION -->
+  <section id="hero-carousel-section" class="relative min-h-[95vh] lg:min-h-screen flex items-center py-28 overflow-hidden">
+    
+    <!-- Full-bleed background slideshow -->
+    <div id="hero-bg-slideshow" class="absolute inset-0 z-0 bg-black overflow-hidden">
+      <!-- Slide 1 (Active on load) -->
+      <div class="hero-bg-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100 z-10" data-slide="0">
+        <img src="images/hero_real_estate.png" alt="Real Estate" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/55 z-10 pointer-events-none"></div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-bg-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0" data-slide="1">
+        <img src="images/hero_global_trade.jpg" alt="Global Trade" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/55 z-10 pointer-events-none"></div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-bg-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0" data-slide="2">
+        <img src="images/hero_industrial.jpg" alt="Industrial Supply" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/55 z-10 pointer-events-none"></div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="hero-bg-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0" data-slide="3">
+        <img src="images/hero_garments.png" alt="Garments &amp; Textiles" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/60 z-10 pointer-events-none"></div>
+      </div>
+      <!-- Slide 5 -->
+      <div class="hero-bg-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0" data-slide="4">
+        <img src="images/hero_hospitality.jpg" alt="Hospitality & Services" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/60 z-10 pointer-events-none"></div>
+      </div>
+      <!-- Radial vignette overlay for high contrast and readability -->
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_left,rgba(0,0,0,0.15),rgba(0,0,0,0.65))] z-20 pointer-events-none"></div>
+    <!-- ABSOLUTE MIDDLE-LEFT: Short Quotes (scrolls naturally with hero) -->
+    <div id="hero-quote-outer" class="absolute top-[42%] -translate-y-1/2 left-8 sm:left-16 lg:left-24 z-40 pointer-events-none max-w-xl sm:max-w-2xl lg:max-w-4xl opacity-0">
+      <div id="hero-quote-container" class="relative h-[80px] sm:h-[120px] lg:h-[160px] w-full">
+        <div class="hero-quote-item absolute inset-0 text-white font-heading text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold capitalize tracking-normal opacity-0 pointer-events-none leading-none sm:leading-tight" data-slide="0">Elevating Modern Skyline.</div>
+        <div class="hero-quote-item absolute inset-0 text-white font-heading text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold capitalize tracking-normal opacity-0 pointer-events-none leading-none sm:leading-tight" data-slide="1">Connecting World Trade.</div>
+        <div class="hero-quote-item absolute inset-0 text-white font-heading text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold capitalize tracking-normal opacity-0 pointer-events-none leading-none sm:leading-tight" data-slide="2">Powering Heavy Industry.</div>
+        <div class="hero-quote-item absolute inset-0 text-white font-heading text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold capitalize tracking-normal opacity-0 pointer-events-none leading-none sm:leading-tight" data-slide="3">Crafting Premium Apparel.</div>
+        <div class="hero-quote-item absolute inset-0 text-white font-heading text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold capitalize tracking-normal opacity-0 pointer-events-none leading-none sm:leading-tight" data-slide="4">Comfort Awaits Guests.</div>
+      </div>
+    </div>
+
+    <!-- ABSOLUTE BOTTOM-RIGHT: Cards + Timer + Arrows (scrolls naturally with hero) -->
+    <div id="hero-controls-outer" class="absolute bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+      <!-- Horizontal card carousel (clipped viewport — shows ~4 cards at once) -->
+      <div id="hero-cards-container" class="relative overflow-hidden opacity-0 translate-y-4 pointer-events-none transition-all duration-500 ease-out" style="max-width:476px">
+        <div id="hero-cards-wrapper" class="flex gap-3" style="will-change:transform">
+
+          <!-- Card 1: Real Estate -->
+          <div class="hero-card-item flex-shrink-0 w-[110px] h-[160px] bg-black relative overflow-hidden shadow-2xl group cursor-pointer border-2 border-transparent transition-all duration-300" data-slide="0">
+            <img src="images/hero_real_estate.png" alt="Real Estate" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+          </div>
+
+          <!-- Card 2: Global Trade -->
+          <div class="hero-card-item flex-shrink-0 w-[110px] h-[160px] bg-black relative overflow-hidden shadow-2xl group cursor-pointer border-2 border-transparent transition-all duration-300" data-slide="1">
+            <img src="images/hero_global_trade.jpg" alt="Global Trade" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+          </div>
+
+          <!-- Card 3: Industrial Supply -->
+          <div class="hero-card-item flex-shrink-0 w-[110px] h-[160px] bg-black relative overflow-hidden shadow-2xl group cursor-pointer border-2 border-transparent transition-all duration-300" data-slide="2">
+            <img src="images/hero_industrial.jpg" alt="Industrial Supply" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+          </div>
+
+          <!-- Card 4: Garments & Textiles -->
+          <div class="hero-card-item flex-shrink-0 w-[110px] h-[160px] bg-black relative overflow-hidden shadow-2xl group cursor-pointer border-2 border-transparent transition-all duration-300" data-slide="3">
+            <img src="images/hero_garments.png" alt="Garments &amp; Textiles" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+          </div>
+
+          <!-- Card 5: Hospitality & Services -->
+          <div class="hero-card-item flex-shrink-0 w-[110px] h-[160px] bg-black relative overflow-hidden shadow-2xl group cursor-pointer border-2 border-transparent transition-all duration-300" data-slide="4">
+            <img src="images/hero_hospitality.jpg" alt="Hospitality &amp; Services" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Timer bar + Arrows row -->
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-1.5 text-white/40 text-[8px] uppercase tracking-widest font-semibold select-none">
+          <span>Next</span>
+          <div class="w-16 h-[2px] bg-white/20 relative overflow-hidden">
+            <div id="hero-timer-bar" class="absolute top-0 left-0 h-full bg-gold w-0"></div>
+          </div>
+        </div>
+        <div class="flex gap-1.5">
+          <button id="hero-prev-btn" class="w-6 h-6 rounded-full border border-white/20 bg-black/40 backdrop-blur-sm text-white flex items-center justify-center hover:bg-white hover:text-dark transition-all duration-300" aria-label="Previous Slide">
+            <i class="fa-solid fa-arrow-left text-[8px]"></i>
+          </button>
+          <button id="hero-next-btn" class="w-6 h-6 rounded-full border border-white/20 bg-black/40 backdrop-blur-sm text-white flex items-center justify-center hover:bg-white hover:text-dark transition-all duration-300" aria-label="Next Slide">
+            <i class="fa-solid fa-arrow-right text-[8px]"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP SECTION -->
+  <section id="leadership-3d-section" class="relative overflow-hidden bg-white lg:h-screen">
+    
+    <!-- Split Layout Card: Chairman Vision Section (Full screen 16:9 aspect ratio) -->
+    <div class="w-full h-full grid grid-cols-1 lg:grid-cols-12 relative z-10">
+      
+      <!-- Left Column: Chairman Photo (Full Height, No padding, No margin) -->
+      <div id="chairman-card-3d" class="lg:col-span-5 relative min-h-[400px] lg:min-h-full overflow-hidden">
+        <img src="images/sunil_bora.jpg" alt="Sunil Bora" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+
+      <!-- Right Column: Chairman Quote Layout -->
+      <div class="lg:col-span-7 p-8 sm:p-12 lg:p-24 flex flex-col justify-center text-left bg-white relative">
+        <!-- Decorative Quote Mark -->
+        <div class="text-7xl font-serif text-gray-300 leading-none select-none mb-4">“</div>
+        
+        <!-- Quote Text -->
+        <blockquote class="font-sans text-xl sm:text-2xl lg:text-3xl leading-relaxed text-gray-400 font-light pr-8" data-i18n="home_chairman_quote">
+          <strong>True growth</strong> is measured not only by success in business, but by the <span class="text-gray-400 font-semibold">legacy of trust and excellence</span> we leave behind.
+        </blockquote>
+        
+        <!-- Proper horizontal divider line, aligned -->
+        <div class="chairman-divider w-24 h-[2px] bg-gray-300 my-8 origin-left"></div>
+        
+        <!-- Author and Designation -->
+        <div class="author-details mt-4">
+          <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-gray-900 tracking-tight" data-i18n="home_leader_sunil_name">Sunil Bora</h3>
+          <p class="text-sm text-gray-500 font-medium uppercase tracking-wider font-semibold mt-2" data-i18n="home_leader_sunil_title">Chairman, Bora Group</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PERSPECTIVE CONTAINER FOR 3D SCROLL -->
+  <div class="perspective-container preserve-3d">
+
+    <!-- INTRODUCTION TEXT SECTION -->
+    <section id="intro-3d-section" class="py-24 lg:py-32 bg-white relative overflow-hidden border-y border-gray-100 preserve-3d will-change-3d">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- Left Side Section Header -->
+          <div class="lg:col-span-5 gsap-reveal">
+            <div class="flex items-center space-x-2 mb-4">
+              <span class="w-8 h-[1px] bg-gold"></span>
+              <span class="text-xs font-heading font-semibold tracking-widest text-gold uppercase" data-i18n="heritage_tag">ABOUT BORA GROUP</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-navy leading-tight mb-6" data-i18n="heritage_title">
+              Foundation of Excellence
+            </h2>
+            <!-- Side Decorative Line -->
+            <div class="h-[2px] w-24 bg-gradient-to-r from-gold to-transparent my-8"></div>
+            
+            <!-- Quick corporate numbers -->
+            <div class="grid grid-cols-2 gap-6 mt-8">
+              <div class="border-l-2 border-gold/40 pl-4">
+                <div class="text-3xl font-heading font-extrabold text-navy counter-val" data-target="79" data-suffix="+">0</div>
+                <div class="text-xs text-gray-500 uppercase tracking-wider font-semibold mt-1" data-i18n="legacy_years">Years of Legacy</div>
+              </div>
+              <div class="border-l-2 border-gold/40 pl-4">
+                <div class="text-3xl font-heading font-extrabold text-navy counter-val" data-target="5" data-suffix="">0</div>
+                <div class="text-xs text-gray-500 uppercase tracking-wider font-semibold mt-1" data-i18n="industries_count">Industries Covered</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side Multi-paragraph intro text -->
+          <div class="lg:col-span-7 gsap-reveal text-gray-600 space-y-6 text-sm lg:text-base leading-relaxed font-light">
+            <p data-i18n="home_intro">
+              Established in 1947 as <strong class="font-medium text-navy">Bora Brothers</strong> and now known as <strong class="font-medium text-navy">BORA GROUP</strong>, the organization is a professionally managed family enterprise with diversified operations across Real Estate, Overseas Trade, Garments & Textiles, Industrial Supplies, and Hospitality & Services. Guided by integrity, operational excellence, and long-term vision, the Group has built a reputation for quality, reliability, and sustainable growth while continuing to create lasting value across every sector it serves.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </div> <!-- Close perspective-container for intro section -->
+
+  <!-- OUR BUSINESSES STICKY SECTION -->
+  <section id="businesses-sticky-section" class="relative overflow-hidden bg-[#F5F5F7] py-16 lg:py-20 w-full">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <h2 class="text-3xl font-heading font-extrabold text-navy uppercase tracking-wider">Our Businesses</h2>
+        </div>
+        <!-- Progress Indicator -->
+        <div class="flex items-center space-x-2 mt-4 md:mt-0">
+          <div class="biz-segment w-12 h-[3px] bg-gray-900 rounded-full cursor-pointer transition-all duration-300" data-slide="0"></div>
+          <div class="biz-segment w-12 h-[3px] bg-gray-200 rounded-full cursor-pointer transition-all duration-300" data-slide="1"></div>
+          <div class="biz-segment w-12 h-[3px] bg-gray-200 rounded-full cursor-pointer transition-all duration-300" data-slide="2"></div>
+          <div class="biz-segment w-12 h-[3px] bg-gray-200 rounded-full cursor-pointer transition-all duration-300" data-slide="3"></div>
+          <div class="biz-segment w-12 h-[3px] bg-gray-200 rounded-full cursor-pointer transition-all duration-300" data-slide="4"></div>
+        </div>
+      </div>
+
+      <!-- Main Layout Grid (2 Columns on Desktop) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left Column: Business Grid Cards (8 cols) -->
+        <div class="lg:col-span-8 grid grid-cols-2 gap-4">
+          
+          <!-- 01 Real Estate -->
+          <div class="biz-card-item active relative overflow-hidden rounded-none border-2 border-[#053C8F] p-5 cursor-pointer transition-all duration-300 flex flex-col justify-between h-[180px] group bg-black" data-slide="0">
+            <img src="images/real_estate_launch.jpg" alt="Real Estate" class="absolute inset-0 w-full h-full object-cover opacity-100 pointer-events-none z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent z-0"></div>
+            <div class="flex items-center justify-between w-full mt-auto relative z-10">
+              <h4 class="biz-card-title font-heading font-extrabold text-sm text-white transition-colors">Real Estate</h4>
+              <div class="flex items-center space-x-1">
+                <span class="biz-card-line h-[1px] bg-white w-8 transition-all duration-300 origin-left"></span>
+                <i class="biz-card-arrow fa-solid fa-arrow-right text-white transition-transform group-hover:translate-x-1"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 Global Trade -->
+          <div class="biz-card-item relative overflow-hidden rounded-none border-2 border-transparent p-5 cursor-pointer transition-all duration-300 flex flex-col justify-between h-[180px] group bg-black" data-slide="1">
+            <img src="images/overseas_trade_ship.jpg" alt="Global Trade" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300 pointer-events-none z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent z-0"></div>
+            <div class="flex items-center justify-between w-full mt-auto relative z-10">
+              <h4 class="biz-card-title font-heading font-bold text-sm text-white/80 transition-colors">Global Trade</h4>
+              <div class="flex items-center space-x-1">
+                <span class="biz-card-line h-[1px] bg-white w-0 group-hover:w-8 transition-all duration-300 origin-left"></span>
+                <i class="biz-card-arrow fa-solid fa-arrow-right text-white/50 transition-transform group-hover:translate-x-1"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 Industrial Supply -->
+          <div class="biz-card-item relative overflow-hidden rounded-none border-2 border-transparent p-5 cursor-pointer transition-all duration-300 flex flex-col justify-between h-[180px] group bg-black" data-slide="2">
+            <img src="images/industrial_supplies.jpg" alt="Industrial Supply" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300 pointer-events-none z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent z-0"></div>
+            <div class="flex items-center justify-between w-full mt-auto relative z-10">
+              <h4 class="biz-card-title font-heading font-bold text-sm text-white/80 transition-colors">Industrial Supply</h4>
+              <div class="flex items-center space-x-1">
+                <span class="biz-card-line h-[1px] bg-white w-0 group-hover:w-8 transition-all duration-300 origin-left"></span>
+                <i class="biz-card-arrow fa-solid fa-arrow-right text-white/50 transition-transform group-hover:translate-x-1"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 Garments & Textiles -->
+          <div class="biz-card-item relative overflow-hidden rounded-none border-2 border-transparent p-5 cursor-pointer transition-all duration-300 flex flex-col justify-between h-[180px] group bg-black" data-slide="3">
+            <img src="images/garments_textiles.png" alt="Garments & Textiles" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300 pointer-events-none z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent z-0"></div>
+            <div class="flex items-center justify-between w-full mt-auto relative z-10">
+              <h4 class="biz-card-title font-heading font-bold text-sm text-white/80 transition-colors">Garments & Textiles</h4>
+              <div class="flex items-center space-x-1">
+                <span class="biz-card-line h-[1px] bg-white w-0 group-hover:w-8 transition-all duration-300 origin-left"></span>
+                <i class="biz-card-arrow fa-solid fa-arrow-right text-white/50 transition-transform group-hover:translate-x-1"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- 05 Hospitality & Services -->
+          <div class="biz-card-item relative overflow-hidden rounded-none border-2 border-transparent p-5 cursor-pointer transition-all duration-300 flex flex-col justify-between h-[180px] group col-span-2 bg-black" data-slide="4">
+            <img src="images/hotel_divya_palace.jpg" alt="Hospitality & Services" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300 pointer-events-none z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent z-0"></div>
+            <div class="flex items-center justify-between w-full mt-auto relative z-10">
+              <h4 class="biz-card-title font-heading font-bold text-sm text-white/80 transition-colors">Hospitality & Services</h4>
+              <div class="flex items-center space-x-1">
+                <span class="biz-card-line h-[1px] bg-white w-0 group-hover:w-8 transition-all duration-300 origin-left"></span>
+                <i class="biz-card-arrow fa-solid fa-arrow-right text-white/50 transition-transform group-hover:translate-x-1"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Slides (4 cols) -->
+        <div class="lg:col-span-4 relative h-[400px] lg:h-[572px] overflow-hidden rounded-none bg-white z-10 shadow-lg">
+          
+          <!-- Slide 1: Real Estate -->
+          <div class="biz-slide-panel absolute inset-0 w-full h-full opacity-100 visible z-10" data-slide="0">
+            <img src="images/real_estate_launch.jpg" alt="Real Estate" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10"></div>
+            
+            <div class="absolute bottom-8 left-6 right-6 z-20 text-left">
+              <span class="text-[9px] font-heading font-semibold tracking-widest text-gold uppercase mb-1 inline-block">Featured Business</span>
+              <h3 class="font-heading font-extrabold text-xl text-white tracking-tight mb-2 uppercase">Real Estate</h3>
+              <p class="text-[11px] text-white/80 font-light leading-relaxed">
+                Creating luxurious residential properties, incorporating state-of-the-art construction materials, strict timeliness, and structural integrity.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 2: Global Trade -->
+          <div class="biz-slide-panel absolute inset-0 w-full h-full opacity-0 invisible z-5" data-slide="1">
+            <img src="images/overseas_trade_ship.jpg" alt="Global Trade" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10"></div>
+            
+            <div class="absolute bottom-8 left-6 right-6 z-20 text-left">
+              <span class="text-[9px] font-heading font-semibold tracking-widest text-gold uppercase mb-1 inline-block">Featured Business</span>
+              <h3 class="font-heading font-extrabold text-xl text-white tracking-tight mb-2 uppercase">Global Trade</h3>
+              <p class="text-[11px] text-white/80 font-light leading-relaxed">
+                Pioneering bulk exports and imports of high-quality grains, oil seeds, animal feed, spices, and fresh agro commodities globally since 1982.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 3: Industrial Supply -->
+          <div class="biz-slide-panel absolute inset-0 w-full h-full opacity-0 invisible z-5" data-slide="2">
+            <img src="images/industrial_supplies.jpg" alt="Industrial Supply" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10"></div>
+            
+            <div class="absolute bottom-8 left-6 right-6 z-20 text-left">
+              <span class="text-[9px] font-heading font-semibold tracking-widest text-gold uppercase mb-1 inline-block">Featured Business</span>
+              <h3 class="font-heading font-extrabold text-xl text-white tracking-tight mb-2 uppercase">Industrial Supply</h3>
+              <p class="text-[11px] text-white/80 font-light leading-relaxed">
+                Delivering machine assemblies, engineering tools, and standard components to processing mills and manufacturing sectors since 1995.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 4: Garments & Textiles -->
+          <div class="biz-slide-panel absolute inset-0 w-full h-full opacity-0 invisible z-5" data-slide="3">
+            <img src="images/garments_textiles.png" alt="Garments & Textiles" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10"></div>
+            
+            <div class="absolute bottom-8 left-6 right-6 z-20 text-left">
+              <span class="text-[9px] font-heading font-semibold tracking-widest text-gold uppercase mb-1 inline-block">Featured Business</span>
+              <h3 class="font-heading font-extrabold text-xl text-white tracking-tight mb-2 uppercase">Garments & Textiles</h3>
+              <p class="text-[11px] text-white/80 font-light leading-relaxed">
+                Fulfilling custom tailoring and bulk garment export contracts. Our modern mills satisfy premium international compliance guidelines.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 5: Hospitality & Services -->
+          <div class="biz-slide-panel absolute inset-0 w-full h-full opacity-0 invisible z-5" data-slide="4">
+            <img src="images/hotel_divya_palace.jpg" alt="Hospitality & Services" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10"></div>
+            
+            <div class="absolute bottom-8 left-6 right-6 z-20 text-left">
+              <span class="text-[9px] font-heading font-semibold tracking-widest text-gold uppercase mb-1 inline-block">Featured Business</span>
+              <h3 class="font-heading font-extrabold text-xl text-white tracking-tight mb-2 uppercase">Hospitality & Services</h3>
+              <p class="text-[11px] text-white/80 font-light leading-relaxed">
+                Providing fine dining experiences, premium lodging operations, and business conference spaces across Maharashtra, India.
+              </p>
+            </div>
+          </div>
+
+          <!-- Active Slide Indicator (Top Right) -->
+          <div class="absolute top-4 right-4 z-20 text-white/90 font-heading text-[10px] tracking-widest uppercase bg-black/30 backdrop-blur-sm px-2.5 py-1 rounded-full">
+            <span id="biz-indicator-current" class="font-bold text-white">01</span> <span class="text-white/40">/</span> <span class="text-white/40">05</span>
+          </div>
+
+          <!-- Controls (Bottom Right) -->
+          <div class="absolute bottom-8 right-6 z-20 flex space-x-2">
+            <button id="biz-prev-btn" class="w-8 h-8 rounded-full border border-white/20 bg-black/40 backdrop-blur-sm text-white flex items-center justify-center text-[10px] hover:bg-white hover:text-dark transition-colors duration-300" aria-label="Previous Slide">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <button id="biz-next-btn" class="w-8 h-8 rounded-full border border-white/20 bg-black/40 backdrop-blur-sm text-white flex items-center justify-center text-[10px] hover:bg-white hover:text-dark transition-colors duration-300" aria-label="Next Slide">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSPECTIVE CONTAINER FOR REMAINING 3D SCROLL -->
+  <div class="perspective-container preserve-3d">
+
+    <!-- CORE VALUES EXPANDING CARDS SECTION -->
+    <section id="values-3d-section" class="py-24 bg-[#F4F7FA] relative overflow-hidden border-t border-gray-100 preserve-3d will-change-3d">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-left max-w-3xl mb-16 gsap-reveal">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-navy" data-i18n="governance_title">
+            Core Values & Principles
+          </h2>
+          <div class="w-12 h-1 bg-gold mt-6"></div>
+        </div>
+
+        <!-- Expanding Cards Container -->
+        <div class="flex justify-center w-full">
+          <ul id="home-expanding-cards" class="w-full max-w-6xl gap-2 grid h-[520px] md:h-[480px] transition-all duration-500 ease-out" style="grid-template-columns: 4fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; grid-template-rows: 1fr;">
+            
+            <!-- 1. Integrity -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="0" data-active="true">
+              <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="Integrity" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Integrity</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Integrity</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Acting honestly and with strong moral principles across all operations and partnerships.</p>
+              </article>
+            </li>
+
+            <!-- 2. Trust -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="1" data-active="false">
+              <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Trust" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Trust</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Trust</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Building credible, reliable connections with clients, partners, and communities.</p>
+              </article>
+            </li>
+
+            <!-- 3. Transparency -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="2" data-active="false">
+              <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="Transparency" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Transparency</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Transparency</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Maintaining openness, accountability, and clear communication in every transaction.</p>
+              </article>
+            </li>
+
+            <!-- 4. Excellence -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="3" data-active="false">
+              <img src="https://images.unsplash.com/photo-1533750516457-a7f992034fec?auto=format&fit=crop&w=800&q=80" alt="Excellence" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Excellence</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Excellence</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Focusing on high execution standards, architectural perfection, and uncompromising quality.</p>
+              </article>
+            </li>
+
+            <!-- 5. Commitment -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="4" data-active="false">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Commitment" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Commitment</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Commitment</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Upholding long-term responsibilities to clients, partners, and stakeholders.</p>
+              </article>
+            </li>
+
+            <!-- 6. Innovation -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="5" data-active="false">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="Innovation" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Innovation</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Innovation</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Pioneering sustainable, efficient workflows and embracing modern technologies.</p>
+              </article>
+            </li>
+
+            <!-- 7. Collaboration -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="6" data-active="false">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Collaboration" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Collaboration</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Collaboration</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Cultivating enduring partnerships and teamwork for mutual growth and shared success.</p>
+              </article>
+            </li>
+
+            <!-- 8. Sustainability -->
+            <li class="expanding-card-item group relative cursor-pointer overflow-hidden rounded-xl shadow-sm" data-index="7" data-active="false">
+              <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=80" alt="Sustainability" class="absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-out group-data-[active=true]:scale-100 group-data-[active=true]:grayscale-0 scale-110 grayscale" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+              <article class="absolute inset-0 flex flex-col justify-end items-center text-center gap-2 p-6 pb-8">
+                <h3 class="expanding-card-vertical-title hidden origin-left text-[11px] font-bold uppercase tracking-widest text-white/80 opacity-100 transition-all duration-500 ease-out md:block group-data-[active=true]:opacity-0 absolute left-3 bottom-16 whitespace-nowrap">Sustainability</h3>
+                <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-white opacity-0 transition-all duration-500 delay-100 ease-out group-data-[active=true]:opacity-100">Sustainability</h3>
+                <p class="w-full max-w-md text-sm text-white/80 opacity-0 transition-all duration-500 delay-200 ease-out group-data-[active=true]:opacity-100 leading-relaxed">Fostering steady, responsible growth and environmental consciousness across market cycles.</p>
+              </article>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expanding Cards JS Controller -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const cardsContainer = document.getElementById('home-expanding-cards');
+        if (!cardsContainer) return;
+        
+        const cards = cardsContainer.querySelectorAll('.expanding-card-item');
+        const itemsCount = cards.length;
+        let isDesktop = window.innerWidth >= 768;
+        let activeIndex = 0;
+        
+        window.addEventListener('resize', () => {
+          isDesktop = window.innerWidth >= 768;
+          updateGrid();
+        });
+        
+        function updateGrid() {
+          cards.forEach((card, index) => {
+            card.setAttribute('data-active', index === activeIndex ? 'true' : 'false');
+          });
+          
+          if (isDesktop) {
+            const columns = Array.from({ length: itemsCount })
+              .map((_, i) => (i === activeIndex ? '4fr' : '1fr'))
+              .join(' ');
+            cardsContainer.style.gridTemplateColumns = columns;
+            cardsContainer.style.gridTemplateRows = '1fr';
+          } else {
+            const rows = Array.from({ length: itemsCount })
+              .map((_, i) => (i === activeIndex ? '4fr' : '1fr'))
+              .join(' ');
+            cardsContainer.style.gridTemplateRows = rows;
+            cardsContainer.style.gridTemplateColumns = '1fr';
+          }
+        }
+        
+        cards.forEach((card, index) => {
+          const activate = () => { activeIndex = index; updateGrid(); };
+          card.addEventListener('mouseenter', activate);
+          card.addEventListener('click', activate);
+          card.addEventListener('focus', activate);
+        });
+        
+        updateGrid();
+      });
+    </script>
+
+    <!-- CTA STRIP -->
+    <section id="cta-3d-section" class="py-20 bg-navy text-white relative overflow-hidden preserve-3d will-change-3d">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(197,168,128,0.12)_0%,transparent_60%)]"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+        <div class="max-w-2xl">
+          <h2 class="text-2xl sm:text-3xl font-heading font-bold mb-3" data-i18n="collab_title">Interested in collaborating with BORA GROUP?</h2>
+          <p class="text-sm text-white/70 font-light" data-i18n="collab_desc">Explore our dynamic range of projects and solutions in Real Estate and Overseas Trade.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+          <a href="business.html" class="btn-premium-gold text-center text-xs whitespace-nowrap" data-i18n="btn_explore_verticals">Explore Business Verticals</a>
+          <a href="contact.html" class="btn-premium-outline text-center text-xs whitespace-nowrap" data-i18n="btn_consult_with_us">Consult With Us</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- DOCKING FOOTER -->
+  <!-- DOCKING FOOTER -->
+  <footer class="footer-glassmorphism pt-20 pb-10 border-t border-gray-200 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(5,60,143,0.03)_0%,transparent_50%)]"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <!-- About column -->
+        <div>
+          <span class="font-heading font-extrabold text-xl tracking-widest text-[#053C8F] block mb-6">
+            BORA <span class="text-gold">GROUP</span>
+          </span>
+          <p class="text-xs text-gray-600 leading-relaxed font-light mb-6" data-i18n="footer_desc">
+            Diversified business group delivering consistent value, disciplined execution, and long-term relationships across multiple industries since 1947.
+          </p>
+          <!-- Social Icons -->
+          <div class="flex space-x-4">
+            <a href="#" class="w-8 h-8 rounded-full border border-gray-200 hover:border-gold hover:text-gold text-gray-600 flex items-center justify-center text-xs transition-colors duration-300"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full border border-gray-200 hover:border-gold hover:text-gold text-gray-600 flex items-center justify-center text-xs transition-colors duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full border border-gray-200 hover:border-gold hover:text-gold text-gray-600 flex items-center justify-center text-xs transition-colors duration-300"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/917304733333" target="_blank" class="w-8 h-8 rounded-full border border-gray-200 hover:border-gold hover:text-gold text-gray-600 flex items-center justify-center text-xs transition-colors duration-300" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-heading font-bold text-xs uppercase tracking-widest text-[#053C8F] mb-6 border-b border-gray-200 pb-3" data-i18n="footer_quick_links">Quick Links</h4>
+          <ul class="space-y-3 text-xs text-gray-600 font-light">
+            <li><a href="index.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_home_page">Home Page</a></li>
+            <li><a href="about.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_company_profile">Company Profile</a></li>
+            <li><a href="business.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_business_sectors">Business Sectors</a></li>
+
+            <li><a href="contact.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_contact_desk">Contact Desk</a></li>
+          </ul>
+        </div>
+
+        <!-- Business Verticals -->
+        <div>
+          <h4 class="font-heading font-bold text-xs uppercase tracking-widest text-[#053C8F] mb-6 border-b border-gray-200 pb-3" data-i18n="footer_operations">Our Operations</h4>
+          <ul class="space-y-3 text-xs text-gray-600 font-light">
+            <li><a href="real-estate.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_real_estate">Real Estate Development</a></li>
+            <li><a href="overseas-trade.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_overseas_trade">Overseas Trade Division</a></li>
+
+            <li><a href="business.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_garment_production">Garment Production</a></li>
+            <li><a href="business.html" class="hover:text-gold transition-colors duration-300" data-i18n="footer_hospitality_overseas">Hospitality & Overseas</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Desk -->
+        <div>
+          <h4 class="font-heading font-bold text-xs uppercase tracking-widest text-[#053C8F] mb-6 border-b border-gray-200 pb-3" data-i18n="footer_inquiries">Inquiries</h4>
+          <ul class="space-y-3 text-xs text-gray-600 font-light">
+            <li class="flex items-start space-x-3">
+              <i class="fa-solid fa-location-dot text-gold mt-0.5"></i>
+              <span data-i18n="footer_location" class="text-gray-600">Kopargaon, Maharashtra, India</span>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fa-solid fa-phone text-gold"></i>
+              <a href="tel:+917304733333" class="hover:text-gold transition-colors text-gray-600">+91 73047 33333</a>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fa-solid fa-envelope text-gold"></i>
+              <a href="mailto:sales@boragroup.co.in" class="hover:text-gold transition-colors text-gray-600">sales@boragroup.co.in</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright bar -->
+      <div class="border-t border-gray-200/60 pt-8 mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] uppercase tracking-widest text-gray-500">
+        <div data-i18n="footer_copyright">
+          © 2026 BORA GROUP. ALL RIGHTS RESERVED.
+        </div>
+        <div class="flex space-x-6">
+          <a href="#" class="hover:text-gold transition-colors" data-i18n="footer_privacy">PRIVACY POLICY</a>
+          <a href="#" class="hover:text-gold transition-colors" data-i18n="footer_terms">TERMS OF USE</a>
+        </div>
+      </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP Animation Engine via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <!-- JavaScript Core -->
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>
+
+
+
